@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+ 
+
+website:
+  title: "My work portfolio"
+  sidebar:
+    style: "docked"
+    left:
+      - text: "My name"
+        href: index.qmd
+      - text: "My research focus"
+        href: research_focus.qmd
+      - text: "My portfolio"
+        href: portfolio.qmd
+
+ 
+format:
+  html:
+    css: styles.css
+    toc: true
+    
+    
+page-footer:
+    center:
+      - text: "Built with love and Quarto"
+      - href: https://quarto.org    
+
+
+
+
